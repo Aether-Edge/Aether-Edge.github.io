@@ -3,7 +3,7 @@
    このファイルは tools/sync-tradingview.mjs により自動更新されます。
    ============================================================ */
 window.AE_DATA = /*__DATA_START__*/{
-  "updated": "2026-12-16T23:48:48.392Z",
+  "updated": "2026-12-17T04:53:40.019Z",
   "totalPublished": 108,
   "scripts": [
     {
@@ -1617,7 +1617,7 @@ window.AE_DATA = /*__DATA_START__*/{
       "access": "open",
       "color": "purple",
       "tags": [],
-      "boosts": 61,
+      "boosts": 62,
       "slug": "a8321Ea4",
       "url": "https://www.tradingview.com/script/a8321Ea4/",
       "featured": false,
