@@ -3,7 +3,7 @@
    このファイルは tools/sync-tradingview.mjs により自動更新されます。
    ============================================================ */
 window.AE_DATA = /*__DATA_START__*/{
-  "updated": "2026-12-18T04:14:10.367Z",
+  "updated": "2026-12-18T12:05:56.293Z",
   "totalPublished": 108,
   "scripts": [
     {
@@ -817,7 +817,7 @@ window.AE_DATA = /*__DATA_START__*/{
       "access": "open",
       "color": "cyan",
       "tags": [],
-      "boosts": 33,
+      "boosts": 34,
       "slug": "SHEsL83I",
       "url": "https://www.tradingview.com/script/SHEsL83I/",
       "featured": false,
@@ -961,7 +961,7 @@ window.AE_DATA = /*__DATA_START__*/{
       "access": "open",
       "color": "emerald",
       "tags": [],
-      "boosts": 600,
+      "boosts": 601,
       "slug": "1ro4FL1E",
       "url": "https://www.tradingview.com/script/1ro4FL1E/",
       "featured": false,
@@ -1553,7 +1553,7 @@ window.AE_DATA = /*__DATA_START__*/{
       "access": "open",
       "color": "purple",
       "tags": [],
-      "boosts": 6,
+      "boosts": 7,
       "slug": "xTOZxD7X",
       "url": "https://www.tradingview.com/script/xTOZxD7X/",
       "featured": false,
