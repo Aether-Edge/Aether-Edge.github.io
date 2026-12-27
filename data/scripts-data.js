@@ -3,7 +3,7 @@
    このファイルは tools/sync-tradingview.mjs により自動更新されます。
    ============================================================ */
 window.AE_DATA = /*__DATA_START__*/{
-  "updated": "2026-12-27T04:39:39.761Z",
+  "updated": "2026-12-27T12:45:54.035Z",
   "totalPublished": 108,
   "scripts": [
     {
